@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Perfil</h1>
+<div class="card">
+    <img src="https://via.placeholder.com/150" class="card-img-top" alt="Foto de Perfil">
+    <div class="card-body">
+        <h5 class="card-title">Nome do Usuário</h5>
+        <p class="card-text">Biografia do usuário...</p>
+        <p>Seguidores: <span id="seguidores">10</span></p>
+        <p>Seguindo: <span id="seguindo">5</span></p>
+    </div>
+</div>
+<h2>Avaliações</h2>
+<ul class="list-group">
+    <li class="list-group-item">"Livro X" - Nota: 5</li>
+    <li class="list-group-item">"Livro Y" - Nota: 4</li>
+</ul>
+{% endblock %}

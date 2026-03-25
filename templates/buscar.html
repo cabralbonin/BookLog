@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Buscar</h1>
+<form id="searchForm" class="input-group mb-3">
+    <input type="text" class="form-control" placeholder="Buscar por título, autor ou gênero">
+    <button class="btn btn-primary" type="submit">Buscar</button>
+</form>
+<div id="searchResults" class="list-group"></div>
+{% endblock %}
